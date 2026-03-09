@@ -1,0 +1,15 @@
+real numero
+
+inicio
+     escriba "ingrese un numero: "
+     lea numero
+     si numero > 0 entonces
+          escriba "el numero es POSITIVO"
+     sino
+          si numero < 0 entonces
+               escriba "el numero es NEGATIVO"
+          sino
+               escriba "el numero es CERO"
+          fin si
+     fin si
+fin
